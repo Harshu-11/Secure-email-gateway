@@ -1,0 +1,4 @@
+Flask
+dnspython
+dkimpy
+pyspf
